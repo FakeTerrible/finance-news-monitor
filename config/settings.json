@@ -1,0 +1,24 @@
+{
+  "poll_interval_seconds": 30,
+  "sources": {
+    "cls": {"enabled": true, "endpoint": "https://m.cls.cn/telegraph"},
+    "eastmoney": {"enabled": true, "endpoint": "https://np-weblist.eastmoney.com/comm/web/getFastNewsList"},
+    "official": {
+      "enabled": true,
+      "endpoint": "",
+      "endpoints": {
+        "szse": "https://www.szse.cn/api/disc/announcement/annList",
+        "sse": "https://query.sse.com.cn/security/stock/queryCompanyBulletin.do"
+      }
+    }
+  },
+  "storage": {
+    "db_path": "../data/news.db",
+    "retention_days": 3
+  },
+  "analysis": {
+    "lexicon_path": "lexicon.json",
+    "mapping_path": "stock_mapping.json",
+    "rule_version": "1.0.0"
+  }
+}
